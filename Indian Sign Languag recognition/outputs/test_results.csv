@@ -1,0 +1,5 @@
+model,errors,accuracy %,95% interval %,macro-F1
+EfficientNet-B0,0,100.0,99.5 to 100.0,1.0
+Baseline CNN,0,100.0,99.5 to 100.0,1.0
+Keypoint SVM (misses = errors),10,98.6,97.5 to 99.3,0.988
+"Hybrid: keypoints, else EfficientNet",9,98.8,97.7 to 99.4,0.988

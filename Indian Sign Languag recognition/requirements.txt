@@ -1,0 +1,16 @@
+# PyTorch: install from https://pytorch.org/get-started/locally/ (CUDA build for GPU, CPU build is enough for the app)
+torch==2.9.1
+torchvision==0.24.1
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.8
+scikit-learn==1.8.0
+pillow==12.0.0
+tqdm==4.67.1
+seaborn==0.13.2
+mediapipe==1.2.3
+joblib
+scipy
+streamlit
+opencv-contrib-python   # only needed for live_eval.py (installed together with mediapipe)
+ipykernel

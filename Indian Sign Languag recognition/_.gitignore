@@ -1,0 +1,14 @@
+# data and large or private files
+Dataset/
+Dataset_own/
+outputs/cache_256.npy
+outputs/effnet_head.pt
+outputs/live_results.csv
+outputs/live_summary.csv
+
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

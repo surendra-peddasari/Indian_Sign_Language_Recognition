@@ -1,0 +1,9 @@
+,baseline CNN %,EfficientNet-B0 %
+original (reference),99.7,100.0
+grayscale,4.9,99.7
+strong blur,73.7,83.0
+darker (x0.6),97.1,99.9
+brighter (x1.4),99.7,99.9
+colour channels swapped (BGR),8.8,99.9
+centre hidden (background only),27.9,40.9
+edges hidden (centre only),86.9,99.5
