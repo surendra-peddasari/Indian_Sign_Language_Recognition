@@ -1,0 +1,15 @@
+# Generated image cache
+Indian Sign Languag recognition/outputs/cache_256.npy
+
+# Python and Jupyter runtime files
+**/__pycache__/
+**/*.py[cod]
+**/.ipynb_checkpoints/
+.venv/
+venv/
+
+# Temporary and editor files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

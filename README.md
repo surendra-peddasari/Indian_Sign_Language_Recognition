@@ -104,7 +104,7 @@ The project uses a dataset containing:
 - One folder per letter
 - `J` and `Z` are absent because they involve motion
 
-The dataset is **not included in this repository**.
+The dataset is included in the repository under `Indian Sign Languag recognition/Dataset/`. It contains **4,972 JPEG images across 24 class folders**. The class counts range from 116 to 259 images.
 
 The documented group-aware split contains:
 
@@ -447,7 +447,7 @@ project-root/
     └── <24 letter folders>
 ```
 
-The exact generated artifacts inside `outputs/` depend on running the training notebook. The dataset is not included in the repository.
+The dataset is included in the repository. The exact generated artifacts inside `outputs/` depend on running the training notebook.
 
 ---
 
@@ -612,4 +612,4 @@ The project demonstrates that:
 
 Add the project's intended software license here before publishing the repository.
 
-The dataset is not included in this repository. Follow the dataset provider/course terms when downloading or redistributing it.
+The dataset is included in this repository. Follow the dataset provider/course terms when using or redistributing it.
