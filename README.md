@@ -96,7 +96,8 @@ A B C D E F G H I K L M N O P Q R S T U V W X Y
 
 ## 5. Dataset
 
-The project uses a dataset containing:
+The project uses a dataset containing: 
+Dataset linl: https://d3ilbtxij3aepc.cloudfront.net/projects/AI-Capstone-Projects/PRAICP-1000-IndiSignLang.zip
 
 - **4,972 JPEG images**
 - **24 classes**
